@@ -1,0 +1,26 @@
+# 🔑 SEGURIDAD CRÍTICA: Nunca subir credenciales, firmas ni claves privadas
+**/key.properties
+**/upload-keystore.jks
+*.jks
+*.keystore
+*.properties
+
+# 📦 Carpetas de compilación y caché de Flutter/Dart (Basura pesada)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# 🧩 Archivos temporales generados por el sistema y Gradle
+.gradle/
+/android/local.properties
+/android/app/src/main/res/drawable-*/
+/android/app/src/main/res/mipmap-*/
+
+# 💻 Archivos de configuración de editores (VS Code / Android Studio / Mac)
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
